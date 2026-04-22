@@ -1,0 +1,13 @@
+<html>
+    <head>
+        <title><%= title %></title>
+    </head>
+    <body>
+        <%- include('nav') %>
+        <form method="post" action="/new">
+            <label for="user">Enter new Username</label>
+            <input id="user" type="text" name="username" placeholder="Enter Username" required />
+            <button type="submit">Submit</button>
+        </form>
+    </body>
+</html>
